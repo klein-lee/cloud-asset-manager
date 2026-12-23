@@ -1,0 +1,1128 @@
+{
+  "accounts": {
+    "mock-research": {
+      "label": "模拟 · 研发云",
+      "domain_id": "mock-domain-mock-research",
+      "project_id": "mock-project-mock-research",
+      "ecs": [
+        {
+          "region": "cn-east-3",
+          "server": {
+            "id": "e583e0ed-b858-5d65-aac8-bcaa84fd81e3",
+            "name": "dev-ecs-01",
+            "status": "ACTIVE",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "8",
+              "ram": "32768"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.11",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                },
+                {
+                  "addr": "203.0.113.20",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "floating"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        },
+        {
+          "region": "cn-east-3",
+          "server": {
+            "id": "5f2c789e-d170-52b8-93c4-1476043e27bf",
+            "name": "dev-ecs-02",
+            "status": "SHUTOFF",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "4",
+              "ram": "16384"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.12",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        },
+        {
+          "region": "cn-east-3",
+          "server": {
+            "id": "d1529681-df21-5447-910b-39826bf81e15",
+            "name": "dev-ecs-03",
+            "status": "ACTIVE",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "16",
+              "ram": "65536"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.13",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        },
+        {
+          "region": "cn-south-1",
+          "server": {
+            "id": "8f453b55-22c5-521f-8d7b-95b126d083d3",
+            "name": "dev-ecs-04",
+            "status": "ACTIVE",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "8",
+              "ram": "16384"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.14",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        }
+      ],
+      "rms": [
+        {
+          "id": "e583e0ed-b858-5d65-aac8-bcaa84fd81e3",
+          "name": "dev-ecs-01",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.11"
+          }
+        },
+        {
+          "id": "5f2c789e-d170-52b8-93c4-1476043e27bf",
+          "name": "dev-ecs-02",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.12"
+          }
+        },
+        {
+          "id": "d1529681-df21-5447-910b-39826bf81e15",
+          "name": "dev-ecs-03",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.13"
+          }
+        },
+        {
+          "id": "8f453b55-22c5-521f-8d7b-95b126d083d3",
+          "name": "dev-ecs-04",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-south-1",
+          "project_id": "mock-project-cn-south-1",
+          "project_name": "cn-south-1",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.14"
+          }
+        },
+        {
+          "id": "fa5fc357-a063-59e3-97d8-b20d15e13330",
+          "name": "dev-vpc-01",
+          "provider": "vpc",
+          "type": "vpcs",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "虚拟私有云"
+          }
+        },
+        {
+          "id": "eac7e9c2-122c-522f-80be-77c06d57b747",
+          "name": "dev-subnet-01",
+          "provider": "vpc",
+          "type": "subnets",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "子网"
+          }
+        },
+        {
+          "id": "21c71dd0-676b-560d-94ca-dda40bd6f0d6",
+          "name": "dev-eip-01",
+          "provider": "vpc",
+          "type": "publicips",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "20 Mbps"
+          }
+        },
+        {
+          "id": "2671095e-6092-56a5-8d88-bc665e360276",
+          "name": "dev-mysql-01",
+          "provider": "rds",
+          "type": "instances",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "MySQL 8.0"
+          }
+        },
+        {
+          "id": "d4673caa-1333-59f2-9326-61834bc56d85",
+          "name": "dev-bucket-01",
+          "provider": "obs",
+          "type": "buckets",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "标准存储"
+          }
+        },
+        {
+          "id": "d51a1143-562d-59eb-9117-487bec3a226b",
+          "name": "dev-volume-01",
+          "provider": "evs",
+          "type": "volumes",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "500 GiB"
+          }
+        },
+        {
+          "id": "a99258a0-b0db-5b31-b071-a23a6d43bb1f",
+          "name": "dev-hss-01",
+          "provider": "hss",
+          "type": "hosts",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "企业版"
+          }
+        },
+        {
+          "id": "98a3a7a5-22c1-58c8-8ca8-5b73c7a9d027",
+          "name": "dev-vault-01",
+          "provider": "cbr",
+          "type": "vaults",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "备份库"
+          }
+        },
+        {
+          "id": "09648058-e1e1-5523-953d-4fe832206e91",
+          "name": "dev-elb-01",
+          "provider": "elb",
+          "type": "loadbalancers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "独享型"
+          }
+        },
+        {
+          "id": "61fc5896-3f57-5161-87aa-accf83f631f6",
+          "name": "dev-cert-01",
+          "provider": "scm",
+          "type": "certificates",
+          "region_id": "global",
+          "project_id": "mock-project-global",
+          "project_name": "global",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "SSL"
+          }
+        },
+        {
+          "id": "e8fae2f5-5070-5c12-9e25-89a6242e5c14",
+          "name": "dev-image-01",
+          "provider": "ims",
+          "type": "images",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "公共镜像"
+          }
+        },
+        {
+          "id": "221ae51a-97e5-58bc-842b-1a52192785b2",
+          "name": "dev-topic-01",
+          "provider": "smn",
+          "type": "topics",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "消息主题"
+          }
+        },
+        {
+          "id": "bb690c3b-45ae-5fe3-ad88-04dde9e7c729",
+          "name": "dev-key-01",
+          "provider": "kms",
+          "type": "keys",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "自定义密钥"
+          }
+        },
+        {
+          "id": "f3d9176a-2351-5495-91b3-377b487f6f90",
+          "name": "dev-cce-01",
+          "provider": "cce",
+          "type": "clusters",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "Kubernetes"
+          }
+        },
+        {
+          "id": "b334aff0-6e07-5500-b958-87944c39d190",
+          "name": "dev-swr-01",
+          "provider": "swr",
+          "type": "repositories",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "镜像仓库"
+          }
+        },
+        {
+          "id": "b1f98208-a83e-5c95-b1bf-d7d2690757c5",
+          "name": "dev-redis-01",
+          "provider": "dcs",
+          "type": "redis",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "Redis"
+          }
+        },
+        {
+          "id": "d716d286-5b3f-5376-a577-59e22e700a18",
+          "name": "dev-logs-01",
+          "provider": "lts",
+          "type": "groups",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "日志组"
+          }
+        },
+        {
+          "id": "b7704e18-5589-568e-a2c7-d5cf028fd763",
+          "name": "dev-extension-01",
+          "provider": "example_new_service",
+          "type": "widgets",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "未知新产品"
+          }
+        }
+      ]
+    },
+    "mock-production": {
+      "label": "模拟 · 生产云",
+      "domain_id": "mock-domain-mock-production",
+      "project_id": "mock-project-mock-production",
+      "ecs": [
+        {
+          "region": "cn-east-3",
+          "server": {
+            "id": "d5d5c424-7952-5309-ad06-bbcb92bb5dce",
+            "name": "prod-ecs-01",
+            "status": "ACTIVE",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "8",
+              "ram": "32768"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.11",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                },
+                {
+                  "addr": "203.0.113.20",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "floating"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        },
+        {
+          "region": "cn-east-3",
+          "server": {
+            "id": "ae5e8b9e-d207-5060-9412-2d76506d4954",
+            "name": "prod-ecs-02",
+            "status": "SHUTOFF",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "4",
+              "ram": "16384"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.12",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        },
+        {
+          "region": "cn-east-3",
+          "server": {
+            "id": "c752d037-6d38-5571-92e0-b895671c56ea",
+            "name": "prod-ecs-03",
+            "status": "ACTIVE",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "16",
+              "ram": "65536"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.13",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        },
+        {
+          "region": "cn-south-1",
+          "server": {
+            "id": "e27e67f5-5a3f-5d5a-8f56-08639aca8046",
+            "name": "prod-ecs-04",
+            "status": "ACTIVE",
+            "flavor": {
+              "id": "s7.large.4",
+              "name": "s7.large.4",
+              "vcpus": "8",
+              "ram": "16384"
+            },
+            "addresses": {
+              "mock-vpc": [
+                {
+                  "addr": "192.0.2.14",
+                  "version": 4,
+                  "OS-EXT-IPS:type": "fixed"
+                }
+              ]
+            },
+            "metadata": {
+              "image_name": "Ubuntu 22.04 LTS",
+              "os_type": "Linux",
+              "vpc_id": "mock-vpc"
+            },
+            "created": "2026-12-01T08:00:00Z"
+          }
+        }
+      ],
+      "rms": [
+        {
+          "id": "d5d5c424-7952-5309-ad06-bbcb92bb5dce",
+          "name": "prod-ecs-01",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.11"
+          }
+        },
+        {
+          "id": "ae5e8b9e-d207-5060-9412-2d76506d4954",
+          "name": "prod-ecs-02",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.12"
+          }
+        },
+        {
+          "id": "c752d037-6d38-5571-92e0-b895671c56ea",
+          "name": "prod-ecs-03",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.13"
+          }
+        },
+        {
+          "id": "e27e67f5-5a3f-5d5a-8f56-08639aca8046",
+          "name": "prod-ecs-04",
+          "provider": "ecs",
+          "type": "cloudservers",
+          "region_id": "cn-south-1",
+          "project_id": "mock-project-cn-south-1",
+          "project_name": "cn-south-1",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "properties": {
+            "flavor": "s7.large.4",
+            "private_ip": "192.0.2.14"
+          }
+        },
+        {
+          "id": "32f50d0a-0d5a-57a3-917c-2a73833c7a88",
+          "name": "prod-vpc-01",
+          "provider": "vpc",
+          "type": "vpcs",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "虚拟私有云"
+          }
+        },
+        {
+          "id": "8d87821e-0cd7-5a40-be34-80f79550feca",
+          "name": "prod-subnet-01",
+          "provider": "vpc",
+          "type": "subnets",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "子网"
+          }
+        },
+        {
+          "id": "5de57522-1f21-5546-ba0c-04ed3ea86b3d",
+          "name": "prod-eip-01",
+          "provider": "vpc",
+          "type": "publicips",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "20 Mbps"
+          }
+        },
+        {
+          "id": "d6e112da-38cc-5e5a-9b68-b5baf5555b58",
+          "name": "prod-mysql-01",
+          "provider": "rds",
+          "type": "instances",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "MySQL 8.0"
+          }
+        },
+        {
+          "id": "dde10d35-094a-5dcc-9556-64dee87e8171",
+          "name": "prod-bucket-01",
+          "provider": "obs",
+          "type": "buckets",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "标准存储"
+          }
+        },
+        {
+          "id": "af9286a1-0494-5480-baf2-73eced1424c6",
+          "name": "prod-volume-01",
+          "provider": "evs",
+          "type": "volumes",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "500 GiB"
+          }
+        },
+        {
+          "id": "22551012-67d3-59d5-8bc7-67b5a44bcbd6",
+          "name": "prod-hss-01",
+          "provider": "hss",
+          "type": "hosts",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "企业版"
+          }
+        },
+        {
+          "id": "e4164591-3225-58fe-b515-d9335e4027cc",
+          "name": "prod-vault-01",
+          "provider": "cbr",
+          "type": "vaults",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "备份库"
+          }
+        },
+        {
+          "id": "0831a1a2-d498-51dd-966e-d8c8e97daf74",
+          "name": "prod-elb-01",
+          "provider": "elb",
+          "type": "loadbalancers",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "独享型"
+          }
+        },
+        {
+          "id": "0e091635-9821-5404-9c14-bc5ec1ae2c1d",
+          "name": "prod-cert-01",
+          "provider": "scm",
+          "type": "certificates",
+          "region_id": "global",
+          "project_id": "mock-project-global",
+          "project_name": "global",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "SSL"
+          }
+        },
+        {
+          "id": "a7148395-7c57-5ce6-986c-d5c87e546238",
+          "name": "prod-image-01",
+          "provider": "ims",
+          "type": "images",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "公共镜像"
+          }
+        },
+        {
+          "id": "1a499134-14bb-5dbf-8d19-a53d2036700d",
+          "name": "prod-topic-01",
+          "provider": "smn",
+          "type": "topics",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "消息主题"
+          }
+        },
+        {
+          "id": "9a75090a-f6c6-5b43-a83c-9278f16db229",
+          "name": "prod-nat-01",
+          "provider": "nat",
+          "type": "nat_gateways",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "NAT 网关"
+          }
+        },
+        {
+          "id": "b6ce1f56-b1cc-5398-99cb-71a3cd834138",
+          "name": "prod-key-01",
+          "provider": "kms",
+          "type": "keys",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "自定义密钥"
+          }
+        },
+        {
+          "id": "c855f380-c5c5-5760-ae6b-3df007203524",
+          "name": "prod-bastion-01",
+          "provider": "cbh",
+          "type": "instances",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "堡垒机"
+          }
+        },
+        {
+          "id": "d338bc5f-e7b5-54a3-be33-e34ec2d067c0",
+          "name": "prod-cce-01",
+          "provider": "cce",
+          "type": "clusters",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "Kubernetes"
+          }
+        },
+        {
+          "id": "90152d86-6dc7-5429-94fe-50574033af16",
+          "name": "prod-swr-01",
+          "provider": "swr",
+          "type": "repositories",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "镜像仓库"
+          }
+        },
+        {
+          "id": "98223ab3-5b52-5636-9a97-33e4a3cf06db",
+          "name": "prod-redis-01",
+          "provider": "dcs",
+          "type": "redis",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "Redis"
+          }
+        },
+        {
+          "id": "098da460-3ea0-52c1-ae69-3b0eab103bdb",
+          "name": "prod-mq-01",
+          "provider": "dms",
+          "type": "instances",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "RocketMQ"
+          }
+        },
+        {
+          "id": "c2caab0e-1fd9-56b2-b433-39a55f1c45e0",
+          "name": "prod-waf-01",
+          "provider": "waf",
+          "type": "instances",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "WAF"
+          }
+        },
+        {
+          "id": "74ea1b9c-3447-58ea-890d-aafce68174c1",
+          "name": "prod-logs-01",
+          "provider": "lts",
+          "type": "groups",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "日志组"
+          }
+        },
+        {
+          "id": "e3073ea6-d066-540b-ba2f-281b9ac7f76a",
+          "name": "prod-extension-01",
+          "provider": "example_new_service",
+          "type": "widgets",
+          "region_id": "cn-east-3",
+          "project_id": "mock-project-cn-east-3",
+          "project_name": "cn-east-3",
+          "ep_id": "0",
+          "ep_name": "default",
+          "state": "Normal",
+          "provisioning_state": "Succeeded",
+          "created": "2026-12-01T08:00:00Z",
+          "updated": "2026-12-19T08:00:00Z",
+          "properties": {
+            "specification": "未知新产品"
+          }
+        }
+      ]
+    }
+  }
+}

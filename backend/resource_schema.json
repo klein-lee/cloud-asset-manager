@@ -1,0 +1,2139 @@
+{
+  "products": {
+    "ECS": [
+      {
+        "key": "cpu",
+        "label": "vCPU (核)",
+        "paths": [
+          "cpu",
+          "flavor.vcpus",
+          "vcpus"
+        ],
+        "table": true
+      },
+      {
+        "key": "ram",
+        "label": "内存 (GiB)",
+        "paths": [
+          "ram"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "私网 IP",
+        "paths": [
+          "private_ip",
+          "private_ips",
+          "private_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "public_ips",
+          "public_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "os",
+        "label": "操作系统",
+        "paths": [
+          "os",
+          "metadata.image_name",
+          "os_name",
+          "os_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "system_disk",
+        "label": "系统盘 (GiB)",
+        "paths": [
+          "system_disk"
+        ],
+        "table": true
+      },
+      {
+        "key": "data_disk",
+        "label": "数据盘 (GiB)",
+        "paths": [
+          "data_disk"
+        ],
+        "table": true
+      },
+      {
+        "key": "flavor",
+        "label": "规格",
+        "paths": [
+          "flavor",
+          "flavor.name",
+          "flavor.id",
+          "flavor_id"
+        ],
+        "table": false
+      }
+    ],
+    "VPC": [
+      {
+        "key": "cidr",
+        "label": "网段 CIDR",
+        "paths": [
+          "cidr",
+          "ipv4_cidr",
+          "destination",
+          "cidr_block"
+        ],
+        "table": true
+      },
+      {
+        "key": "gateway_ip",
+        "label": "网关地址",
+        "paths": [
+          "gateway_ip",
+          "gateway"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "subnet_id",
+        "label": "子网 ID",
+        "paths": [
+          "subnet_id"
+        ],
+        "table": false
+      },
+      {
+        "key": "availability_zone",
+        "label": "可用区",
+        "paths": [
+          "availability_zone"
+        ],
+        "table": true
+      },
+      {
+        "key": "network_status",
+        "label": "网络状态",
+        "paths": [
+          "network_status",
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "rule_ids",
+        "label": "安全组规则 ID",
+        "paths": [
+          "rule_ids",
+          "security_group_rules.id"
+        ],
+        "table": false
+      }
+    ],
+    "RDS": [
+      {
+        "key": "engine",
+        "label": "数据库引擎",
+        "paths": [
+          "engine",
+          "datastore.type",
+          "datastore_type",
+          "db_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "engine_version",
+        "label": "数据库版本",
+        "paths": [
+          "engine_version",
+          "datastore.version",
+          "datastore_version",
+          "version"
+        ],
+        "table": true
+      },
+      {
+        "key": "instance_mode",
+        "label": "部署模式",
+        "paths": [
+          "instance_mode",
+          "type",
+          "instance_type",
+          "ha_mode"
+        ],
+        "table": true
+      },
+      {
+        "key": "flavor",
+        "label": "实例规格",
+        "paths": [
+          "flavor",
+          "flavor_ref",
+          "flavor.name",
+          "flavor_id",
+          "flavorRef"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "内网地址",
+        "paths": [
+          "private_ip",
+          "private_ips",
+          "private_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网地址",
+        "paths": [
+          "public_ip",
+          "public_ips",
+          "public_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "port",
+        "label": "端口",
+        "paths": [
+          "port"
+        ],
+        "table": true
+      },
+      {
+        "key": "storage_size",
+        "label": "存储容量 (GiB)",
+        "paths": [
+          "storage_size",
+          "volume.size",
+          "storage.size",
+          "volume_size",
+          "disk.size",
+          "volumeSize"
+        ],
+        "table": true
+      },
+      {
+        "key": "storage_type",
+        "label": "存储类型",
+        "paths": [
+          "storage_type",
+          "volume.type",
+          "storage.type"
+        ],
+        "table": false
+      },
+      {
+        "key": "service_status",
+        "label": "实例状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": false
+      },
+      {
+        "key": "subnet_id",
+        "label": "子网 ID",
+        "paths": [
+          "subnet_id"
+        ],
+        "table": false
+      },
+      {
+        "key": "private_dns",
+        "label": "内网域名",
+        "paths": [
+          "private_dns",
+          "private_dns_names"
+        ],
+        "table": false
+      },
+      {
+        "key": "public_dns",
+        "label": "公网域名",
+        "paths": [
+          "public_dns",
+          "public_dns_names"
+        ],
+        "table": false
+      }
+    ],
+    "OBS": [
+      {
+        "key": "storage_class",
+        "label": "存储类别",
+        "paths": [
+          "storage_class",
+          "storageClass"
+        ],
+        "table": true
+      },
+      {
+        "key": "location",
+        "label": "桶所在区域",
+        "paths": [
+          "location",
+          "region",
+          "region_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "bucket_type",
+        "label": "桶类型",
+        "paths": [
+          "bucket_type",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "object_count",
+        "label": "对象数量",
+        "paths": [
+          "object_count",
+          "object_num",
+          "objectNumber"
+        ],
+        "table": true
+      },
+      {
+        "key": "used_capacity",
+        "label": "已用容量",
+        "paths": [
+          "used_capacity",
+          "storage_usage",
+          "used_size",
+          "storage_size"
+        ],
+        "table": true
+      },
+      {
+        "key": "versioning",
+        "label": "版本控制",
+        "paths": [
+          "versioning",
+          "versioning.status",
+          "versioning_status"
+        ],
+        "table": true
+      },
+      {
+        "key": "encryption",
+        "label": "加密方式",
+        "paths": [
+          "encryption",
+          "encryption.sse_algorithm",
+          "encryption_algorithm"
+        ],
+        "table": false
+      }
+    ],
+    "EVS": [
+      {
+        "key": "size",
+        "label": "容量 (GiB)",
+        "paths": [
+          "size",
+          "volume_size"
+        ],
+        "table": true
+      },
+      {
+        "key": "volume_type",
+        "label": "磁盘类型",
+        "paths": [
+          "volume_type",
+          "disk_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "磁盘状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "attached_server",
+        "label": "挂载云服务器 ID",
+        "paths": [
+          "attached_server",
+          "attachments.server_id",
+          "attachments.serverId"
+        ],
+        "table": true
+      },
+      {
+        "key": "device",
+        "label": "挂载点",
+        "paths": [
+          "device",
+          "attachments.device"
+        ],
+        "table": true
+      },
+      {
+        "key": "bootable",
+        "label": "可启动",
+        "paths": [
+          "bootable"
+        ],
+        "table": false
+      },
+      {
+        "key": "availability_zone",
+        "label": "可用区",
+        "paths": [
+          "availability_zone"
+        ],
+        "table": true
+      },
+      {
+        "key": "encrypted",
+        "label": "加密",
+        "paths": [
+          "encrypted"
+        ],
+        "table": false
+      }
+    ],
+    "HSS": [
+      {
+        "key": "host_name",
+        "label": "主机名称",
+        "paths": [
+          "host_name",
+          "hostname"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "私网 IP",
+        "paths": [
+          "private_ip",
+          "private_ip_address",
+          "agent_ip",
+          "host_ip",
+          "host_private_ip"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "public_ip_address",
+          "host_public_ip"
+        ],
+        "table": false
+      },
+      {
+        "key": "protection",
+        "label": "防护状态",
+        "paths": [
+          "protection",
+          "protect_status",
+          "protection_status"
+        ],
+        "table": true
+      },
+      {
+        "key": "edition",
+        "label": "防护版本",
+        "paths": [
+          "edition",
+          "version",
+          "product_type",
+          "version_name",
+          "protect_version"
+        ],
+        "table": true
+      },
+      {
+        "key": "agent_status",
+        "label": "Agent 状态",
+        "paths": [
+          "agent_status"
+        ],
+        "table": true
+      },
+      {
+        "key": "os",
+        "label": "操作系统",
+        "paths": [
+          "os",
+          "os_name",
+          "os_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "risk",
+        "label": "风险状态",
+        "paths": [
+          "risk",
+          "risk_status"
+        ],
+        "table": false
+      }
+    ],
+    "CBR": [
+      {
+        "key": "backup_type",
+        "label": "备份类型",
+        "paths": [
+          "backup_type",
+          "billing.object_type",
+          "object_type",
+          "resource_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "capacity",
+        "label": "总容量 (GiB)",
+        "paths": [
+          "capacity",
+          "billing.size",
+          "size"
+        ],
+        "table": true
+      },
+      {
+        "key": "used_capacity",
+        "label": "已用容量 (GiB)",
+        "paths": [
+          "used_capacity",
+          "used",
+          "used_size",
+          "billing.used"
+        ],
+        "table": true
+      },
+      {
+        "key": "protect_count",
+        "label": "已保护资源数",
+        "paths": [
+          "protect_count",
+          "resource_count",
+          "resources_count"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "存储库状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "backup_mode",
+        "label": "备份模式",
+        "paths": [
+          "backup_mode",
+          "billing.protect_type",
+          "protect_type",
+          "backup_type"
+        ],
+        "table": false
+      },
+      {
+        "key": "policy_id",
+        "label": "策略 ID",
+        "paths": [
+          "policy_id",
+          "policy_ids"
+        ],
+        "table": false
+      },
+      {
+        "key": "vault_id",
+        "label": "存储库 ID",
+        "paths": [
+          "vault_id"
+        ],
+        "table": false
+      }
+    ],
+    "ELB": [
+      {
+        "key": "private_ip",
+        "label": "私网 VIP",
+        "paths": [
+          "private_ip",
+          "vip_address",
+          "private_ip_address",
+          "address"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "弹性公网 IP",
+        "paths": [
+          "public_ip",
+          "publicips.publicip_address",
+          "eips.public_ip_address",
+          "public_ip_address",
+          "publicips.public_ip_address",
+          "eips.eip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "protocol",
+        "label": "协议",
+        "paths": [
+          "protocol"
+        ],
+        "table": true
+      },
+      {
+        "key": "port",
+        "label": "监听/后端端口",
+        "paths": [
+          "port",
+          "protocol_port"
+        ],
+        "table": true
+      },
+      {
+        "key": "algorithm",
+        "label": "负载均衡算法",
+        "paths": [
+          "algorithm",
+          "lb_algorithm"
+        ],
+        "table": true
+      },
+      {
+        "key": "flavor",
+        "label": "规格",
+        "paths": [
+          "flavor",
+          "l4_flavor_id",
+          "l7_flavor_id",
+          "flavor_id"
+        ],
+        "table": false
+      },
+      {
+        "key": "service_status",
+        "label": "运行状态",
+        "paths": [
+          "operating_status",
+          "provisioning_status",
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": false
+      },
+      {
+        "key": "loadbalancer_id",
+        "label": "所属负载均衡 ID",
+        "paths": [
+          "loadbalancer_id",
+          "loadbalancers.id"
+        ],
+        "table": true
+      },
+      {
+        "key": "pool_id",
+        "label": "后端服务器组 ID",
+        "paths": [
+          "pool_id",
+          "pools.id",
+          "default_pool_id"
+        ],
+        "table": false
+      },
+      {
+        "key": "listener_ids",
+        "label": "监听器 ID",
+        "paths": [
+          "listener_ids",
+          "listeners.id"
+        ],
+        "table": false
+      },
+      {
+        "key": "healthmonitor_type",
+        "label": "健康检查协议",
+        "paths": [
+          "healthmonitor_type",
+          "type",
+          "monitor_type"
+        ],
+        "table": false
+      }
+    ],
+    "CCM": [
+      {
+        "key": "domain_name",
+        "label": "证书域名",
+        "paths": [
+          "domain_name",
+          "common_name",
+          "domain",
+          "domains"
+        ],
+        "table": true
+      },
+      {
+        "key": "cert_type",
+        "label": "证书类型",
+        "paths": [
+          "cert_type",
+          "certificate_type",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "issuer",
+        "label": "颁发机构",
+        "paths": [
+          "issuer",
+          "ca",
+          "ca_name"
+        ],
+        "table": true
+      },
+      {
+        "key": "valid_from",
+        "label": "生效时间",
+        "paths": [
+          "valid_from",
+          "start_time",
+          "not_before",
+          "start_date"
+        ],
+        "table": false
+      },
+      {
+        "key": "valid_to",
+        "label": "到期时间",
+        "paths": [
+          "valid_to",
+          "expire_time",
+          "expiration_time",
+          "not_after",
+          "end_time",
+          "expire_at",
+          "expire_date"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "证书状态",
+        "paths": [
+          "status",
+          "cert_status"
+        ],
+        "table": true
+      }
+    ],
+    "EIP": [
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "public_ip_address",
+          "ip_address",
+          "publicip_address",
+          "publicipAddress"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "绑定私网 IP",
+        "paths": [
+          "private_ip",
+          "private_ip_address",
+          "vnic.private_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "bandwidth",
+        "label": "带宽 (Mbit/s)",
+        "paths": [
+          "bandwidth",
+          "bandwidth.size",
+          "bandwidth_size",
+          "size"
+        ],
+        "table": true
+      },
+      {
+        "key": "ip_type",
+        "label": "线路类型",
+        "paths": [
+          "ip_type",
+          "type",
+          "network_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "绑定状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "associate_id",
+        "label": "绑定资源 ID",
+        "paths": [
+          "associate_id",
+          "associate_instance_id",
+          "port_id",
+          "vnic.port_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "billing_mode",
+        "label": "计费方式",
+        "paths": [
+          "billing_mode",
+          "billing_info.billing_mode",
+          "bandwidth.charge_mode",
+          "charge_mode"
+        ],
+        "table": false
+      }
+    ],
+    "IMS": [
+      {
+        "key": "os",
+        "label": "操作系统",
+        "paths": [
+          "os",
+          "__os_type",
+          "__os_version",
+          "os_type",
+          "os_version",
+          "__platform"
+        ],
+        "table": true
+      },
+      {
+        "key": "image_type",
+        "label": "镜像类型",
+        "paths": [
+          "image_type",
+          "__imagetype",
+          "imagetype"
+        ],
+        "table": true
+      },
+      {
+        "key": "disk_format",
+        "label": "镜像格式",
+        "paths": [
+          "disk_format"
+        ],
+        "table": true
+      },
+      {
+        "key": "min_disk",
+        "label": "最小磁盘 (GiB)",
+        "paths": [
+          "min_disk"
+        ],
+        "table": true
+      },
+      {
+        "key": "min_ram",
+        "label": "最小内存 (MiB)",
+        "paths": [
+          "min_ram"
+        ],
+        "table": false
+      },
+      {
+        "key": "image_size",
+        "label": "镜像大小 (B)",
+        "paths": [
+          "image_size",
+          "size",
+          "__image_size"
+        ],
+        "table": false
+      },
+      {
+        "key": "service_status",
+        "label": "镜像状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "architecture",
+        "label": "架构",
+        "paths": [
+          "architecture"
+        ],
+        "table": true
+      },
+      {
+        "key": "visibility",
+        "label": "可见性",
+        "paths": [
+          "visibility"
+        ],
+        "table": false
+      }
+    ],
+    "SMN": [
+      {
+        "key": "topic_name",
+        "label": "主题名称",
+        "paths": [
+          "topic_name",
+          "display_name",
+          "name"
+        ],
+        "table": true
+      },
+      {
+        "key": "topic_urn",
+        "label": "主题 URN",
+        "paths": [
+          "topic_urn"
+        ],
+        "table": true
+      },
+      {
+        "key": "protocol",
+        "label": "订阅协议",
+        "paths": [
+          "protocol"
+        ],
+        "table": true
+      },
+      {
+        "key": "subscription_count",
+        "label": "订阅数量",
+        "paths": [
+          "subscription_count"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "订阅状态",
+        "paths": [
+          "status",
+          "subscription_status"
+        ],
+        "table": true
+      }
+    ],
+    "NAT": [
+      {
+        "key": "nat_spec",
+        "label": "网关规格",
+        "paths": [
+          "nat_spec",
+          "spec",
+          "size"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id",
+          "router_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "subnet_id",
+        "label": "子网/网络 ID",
+        "paths": [
+          "subnet_id",
+          "internal_network_id",
+          "network_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "floating_ip_address",
+          "public_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "cidr",
+        "label": "源网段",
+        "paths": [
+          "cidr"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "私网 IP",
+        "paths": [
+          "private_ip",
+          "private_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "port",
+        "label": "内外部端口",
+        "paths": [
+          "port",
+          "external_service_port",
+          "internal_service_port"
+        ],
+        "table": false
+      },
+      {
+        "key": "service_status",
+        "label": "网关/规则状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "DEW": [
+      {
+        "key": "key_alias",
+        "label": "密钥别名",
+        "paths": [
+          "key_alias",
+          "alias"
+        ],
+        "table": true
+      },
+      {
+        "key": "key_spec",
+        "label": "密钥规格",
+        "paths": [
+          "key_spec",
+          "key_algorithm"
+        ],
+        "table": true
+      },
+      {
+        "key": "key_usage",
+        "label": "密钥用途",
+        "paths": [
+          "key_usage"
+        ],
+        "table": true
+      },
+      {
+        "key": "origin",
+        "label": "密钥来源",
+        "paths": [
+          "origin"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "密钥状态",
+        "paths": [
+          "key_state",
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "rotation_enabled",
+        "label": "自动轮转",
+        "paths": [
+          "rotation_enabled",
+          "rotation_status"
+        ],
+        "table": true
+      }
+    ],
+    "CBH": [
+      {
+        "key": "instance_mode",
+        "label": "版本 / 规格",
+        "paths": [
+          "instance_mode",
+          "flavor",
+          "instance_type",
+          "product_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "私网 IP",
+        "paths": [
+          "private_ip",
+          "private_ip_address",
+          "ip"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "eip",
+          "public_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "实例状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "availability_zone",
+        "label": "可用区",
+        "paths": [
+          "availability_zone"
+        ],
+        "table": false
+      }
+    ],
+    "WAF": [
+      {
+        "key": "domain_name",
+        "label": "防护域名",
+        "paths": [
+          "domain_name",
+          "hostname",
+          "domain"
+        ],
+        "table": true
+      },
+      {
+        "key": "protection_mode",
+        "label": "防护模式",
+        "paths": [
+          "protection_mode",
+          "protect_status",
+          "protect_mode",
+          "mode"
+        ],
+        "table": true
+      },
+      {
+        "key": "cname",
+        "label": "CNAME",
+        "paths": [
+          "cname"
+        ],
+        "table": true
+      },
+      {
+        "key": "protocol",
+        "label": "协议",
+        "paths": [
+          "protocol"
+        ],
+        "table": false
+      },
+      {
+        "key": "service_status",
+        "label": "服务状态",
+        "paths": [
+          "status",
+          "access_status"
+        ],
+        "table": true
+      },
+      {
+        "key": "policy_id",
+        "label": "防护策略 ID",
+        "paths": [
+          "policy_id",
+          "policyid"
+        ],
+        "table": false
+      },
+      {
+        "key": "instance_mode",
+        "label": "部署模式",
+        "paths": [
+          "instance_mode",
+          "type",
+          "mode",
+          "instance_type"
+        ],
+        "table": true
+      }
+    ],
+    "DNS": [
+      {
+        "key": "domain_name",
+        "label": "域名 / 区域",
+        "paths": [
+          "domain_name",
+          "name",
+          "zone_name"
+        ],
+        "table": true
+      },
+      {
+        "key": "record_type",
+        "label": "解析类型",
+        "paths": [
+          "record_type",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "records",
+        "label": "解析记录",
+        "paths": [
+          "records"
+        ],
+        "table": true
+      },
+      {
+        "key": "ttl",
+        "label": "TTL (秒)",
+        "paths": [
+          "ttl"
+        ],
+        "table": true
+      },
+      {
+        "key": "zone_type",
+        "label": "域名类型",
+        "paths": [
+          "zone_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "recordset_count",
+        "label": "记录集数量",
+        "paths": [
+          "recordset_count",
+          "record_num"
+        ],
+        "table": false
+      },
+      {
+        "key": "service_status",
+        "label": "状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "DOMAINS": [
+      {
+        "key": "domain_name",
+        "label": "域名",
+        "paths": [
+          "domain_name",
+          "name"
+        ],
+        "table": true
+      },
+      {
+        "key": "registrar",
+        "label": "注册商",
+        "paths": [
+          "registrar"
+        ],
+        "table": true
+      },
+      {
+        "key": "valid_from",
+        "label": "注册时间",
+        "paths": [
+          "valid_from",
+          "register_time",
+          "registration_time",
+          "created_at"
+        ],
+        "table": true
+      },
+      {
+        "key": "valid_to",
+        "label": "到期时间",
+        "paths": [
+          "valid_to",
+          "expire_time",
+          "expiration_time",
+          "expire_date"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "域名状态",
+        "paths": [
+          "status",
+          "domain_status"
+        ],
+        "table": true
+      }
+    ],
+    "CCE": [
+      {
+        "key": "cluster_type",
+        "label": "集群类型",
+        "paths": [
+          "cluster_type",
+          "spec.type",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "engine_version",
+        "label": "Kubernetes 版本",
+        "paths": [
+          "engine_version",
+          "spec.version",
+          "version"
+        ],
+        "table": true
+      },
+      {
+        "key": "flavor",
+        "label": "集群规格",
+        "paths": [
+          "flavor",
+          "spec.flavor"
+        ],
+        "table": true
+      },
+      {
+        "key": "node_count",
+        "label": "节点数",
+        "paths": [
+          "node_count"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id",
+          "spec.hostNetwork.vpc"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "集群状态",
+        "paths": [
+          "status.phase",
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "SWR": [
+      {
+        "key": "repository",
+        "label": "镜像仓库",
+        "paths": [
+          "repository",
+          "name",
+          "repository_name"
+        ],
+        "table": true
+      },
+      {
+        "key": "namespace",
+        "label": "组织",
+        "paths": [
+          "namespace",
+          "organization"
+        ],
+        "table": true
+      },
+      {
+        "key": "visibility",
+        "label": "可见性",
+        "paths": [
+          "visibility",
+          "is_public"
+        ],
+        "table": true
+      },
+      {
+        "key": "image_type",
+        "label": "镜像类型",
+        "paths": [
+          "image_type",
+          "category",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "download_count",
+        "label": "下载次数",
+        "paths": [
+          "download_count"
+        ],
+        "table": true
+      },
+      {
+        "key": "tag_count",
+        "label": "版本数",
+        "paths": [
+          "tag_count"
+        ],
+        "table": true
+      }
+    ],
+    "DCS": [
+      {
+        "key": "engine",
+        "label": "缓存引擎",
+        "paths": [
+          "engine",
+          "engine_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "engine_version",
+        "label": "引擎版本",
+        "paths": [
+          "engine_version"
+        ],
+        "table": true
+      },
+      {
+        "key": "capacity",
+        "label": "容量 (GiB)",
+        "paths": [
+          "capacity"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "连接地址",
+        "paths": [
+          "private_ip",
+          "ip",
+          "domain_name"
+        ],
+        "table": true
+      },
+      {
+        "key": "port",
+        "label": "端口",
+        "paths": [
+          "port"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "实例状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "flavor",
+        "label": "规格",
+        "paths": [
+          "flavor",
+          "spec_code"
+        ],
+        "table": true
+      }
+    ],
+    "DMS": [
+      {
+        "key": "engine",
+        "label": "消息引擎",
+        "paths": [
+          "engine",
+          "engine_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "engine_version",
+        "label": "引擎版本",
+        "paths": [
+          "engine_version"
+        ],
+        "table": true
+      },
+      {
+        "key": "flavor",
+        "label": "规格",
+        "paths": [
+          "flavor",
+          "specification"
+        ],
+        "table": true
+      },
+      {
+        "key": "storage_size",
+        "label": "存储 (GiB)",
+        "paths": [
+          "storage_size",
+          "storage_space"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "内网地址",
+        "paths": [
+          "private_ip",
+          "connect_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网地址",
+        "paths": [
+          "public_ip",
+          "public_connect_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "VPN": [
+      {
+        "key": "gateway_ip",
+        "label": "网关 IP",
+        "paths": [
+          "gateway_ip",
+          "ip",
+          "eip.address"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "bandwidth",
+        "label": "带宽 (Mbit/s)",
+        "paths": [
+          "bandwidth"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "连接/网关状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "cidr",
+        "label": "网络网段",
+        "paths": [
+          "cidr",
+          "local_subnets",
+          "peer_subnets"
+        ],
+        "table": true
+      }
+    ],
+    "LTS": [
+      {
+        "key": "log_group",
+        "label": "日志组",
+        "paths": [
+          "log_group",
+          "log_group_name",
+          "log_group_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "retention",
+        "label": "保存天数",
+        "paths": [
+          "retention",
+          "ttl",
+          "retention_days",
+          "log_group_ttl"
+        ],
+        "table": true
+      },
+      {
+        "key": "log_stream",
+        "label": "日志流",
+        "paths": [
+          "log_stream",
+          "log_stream_name",
+          "log_stream_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "CES": [
+      {
+        "key": "alarm_name",
+        "label": "告警规则",
+        "paths": [
+          "alarm_name",
+          "name"
+        ],
+        "table": true
+      },
+      {
+        "key": "metric_name",
+        "label": "监控指标",
+        "paths": [
+          "metric_name",
+          "metric.metric_name"
+        ],
+        "table": true
+      },
+      {
+        "key": "namespace",
+        "label": "命名空间",
+        "paths": [
+          "namespace",
+          "metric.namespace"
+        ],
+        "table": true
+      },
+      {
+        "key": "enabled",
+        "label": "是否启用",
+        "paths": [
+          "enabled",
+          "alarm_enabled"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "状态",
+        "paths": [
+          "alarm_state",
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "BMS": [
+      {
+        "key": "flavor",
+        "label": "规格",
+        "paths": [
+          "flavor",
+          "flavor.name",
+          "flavor_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "os",
+        "label": "操作系统",
+        "paths": [
+          "os",
+          "metadata.image_name",
+          "os_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "内网 IP",
+        "paths": [
+          "private_ip",
+          "private_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "public_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "实例状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "DDS": [
+      {
+        "key": "engine",
+        "label": "数据库引擎",
+        "paths": [
+          "engine",
+          "datastore.type"
+        ],
+        "table": true
+      },
+      {
+        "key": "engine_version",
+        "label": "数据库版本",
+        "paths": [
+          "engine_version",
+          "datastore.version"
+        ],
+        "table": true
+      },
+      {
+        "key": "instance_mode",
+        "label": "部署模式",
+        "paths": [
+          "instance_mode",
+          "mode",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "storage_size",
+        "label": "磁盘 (GiB)",
+        "paths": [
+          "storage_size",
+          "volume.size"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "内网地址",
+        "paths": [
+          "private_ip",
+          "private_ips"
+        ],
+        "table": true
+      },
+      {
+        "key": "port",
+        "label": "端口",
+        "paths": [
+          "port"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "实例状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "DRS": [
+      {
+        "key": "task_type",
+        "label": "任务类型",
+        "paths": [
+          "task_type",
+          "job_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "engine",
+        "label": "数据库引擎",
+        "paths": [
+          "engine",
+          "engine_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "task_mode",
+        "label": "任务模式",
+        "paths": [
+          "task_mode",
+          "job_direction",
+          "mode"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "任务状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": true
+      }
+    ],
+    "SFS": [
+      {
+        "key": "capacity",
+        "label": "容量 (GiB)",
+        "paths": [
+          "capacity",
+          "size"
+        ],
+        "table": true
+      },
+      {
+        "key": "protocol",
+        "label": "文件协议",
+        "paths": [
+          "protocol",
+          "share_proto"
+        ],
+        "table": true
+      },
+      {
+        "key": "mount_path",
+        "label": "挂载地址",
+        "paths": [
+          "mount_path",
+          "export_location",
+          "mount_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "文件系统状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      },
+      {
+        "key": "vpc_id",
+        "label": "所属 VPC",
+        "paths": [
+          "vpc_id"
+        ],
+        "table": true
+      }
+    ],
+    "IAM": [
+      {
+        "key": "identity_type",
+        "label": "身份类型",
+        "paths": [
+          "identity_type",
+          "type"
+        ],
+        "table": true
+      },
+      {
+        "key": "enabled",
+        "label": "启用状态",
+        "paths": [
+          "enabled"
+        ],
+        "table": true
+      },
+      {
+        "key": "domain_id",
+        "label": "账号 ID",
+        "paths": [
+          "domain_id"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "CTS": [
+      {
+        "key": "tracker_type",
+        "label": "追踪器类型",
+        "paths": [
+          "tracker_type"
+        ],
+        "table": true
+      },
+      {
+        "key": "tracker_name",
+        "label": "追踪器名称",
+        "paths": [
+          "tracker_name",
+          "name"
+        ],
+        "table": true
+      },
+      {
+        "key": "bucket_name",
+        "label": "转储桶",
+        "paths": [
+          "bucket_name",
+          "obs_info.bucket_name"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "状态",
+        "paths": [
+          "status"
+        ],
+        "table": true
+      }
+    ],
+    "OTHER": [
+      {
+        "key": "spec",
+        "label": "规格",
+        "paths": [
+          "spec",
+          "specification",
+          "flavor",
+          "flavor_id",
+          "size"
+        ],
+        "table": true
+      },
+      {
+        "key": "private_ip",
+        "label": "私网 IP",
+        "paths": [
+          "private_ip",
+          "private_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "public_ip",
+        "label": "公网 IP",
+        "paths": [
+          "public_ip",
+          "public_ip_address"
+        ],
+        "table": true
+      },
+      {
+        "key": "service_status",
+        "label": "产品状态",
+        "paths": [
+          "status",
+          "operating_status",
+          "provisioning_status"
+        ],
+        "table": true
+      }
+    ]
+  },
+  "subtypes": {
+    "VPC": {
+      "vpcs": [
+        "cidr",
+        "network_status"
+      ],
+      "subnets": [
+        "cidr",
+        "gateway_ip",
+        "vpc_id",
+        "availability_zone",
+        "network_status"
+      ],
+      "securitygroups": [
+        "vpc_id",
+        "network_status",
+        "rule_ids"
+      ]
+    },
+    "ELB": {
+      "loadbalancers": [
+        "private_ip",
+        "public_ip",
+        "flavor",
+        "service_status",
+        "vpc_id",
+        "listener_ids"
+      ],
+      "listeners": [
+        "protocol",
+        "port",
+        "service_status",
+        "loadbalancer_id",
+        "pool_id"
+      ],
+      "pools": [
+        "protocol",
+        "algorithm",
+        "loadbalancer_id",
+        "listener_ids",
+        "service_status"
+      ],
+      "healthmonitors": [
+        "healthmonitor_type",
+        "pool_id",
+        "service_status"
+      ],
+      "members": [
+        "private_ip",
+        "port",
+        "pool_id",
+        "service_status"
+      ]
+    },
+    "EIP": {
+      "bandwidths": [
+        "bandwidth",
+        "billing_mode",
+        "service_status"
+      ]
+    },
+    "DNS": {
+      "zones": [
+        "domain_name",
+        "zone_type",
+        "ttl",
+        "recordset_count",
+        "service_status"
+      ],
+      "recordsets": [
+        "domain_name",
+        "record_type",
+        "records",
+        "ttl",
+        "service_status"
+      ]
+    },
+    "SMN": {
+      "topics": [
+        "topic_name",
+        "topic_urn",
+        "subscription_count"
+      ],
+      "subscriptions": [
+        "topic_urn",
+        "protocol",
+        "service_status"
+      ]
+    },
+    "NAT": {
+      "snatrules": [
+        "cidr",
+        "public_ip",
+        "subnet_id",
+        "service_status"
+      ],
+      "dnatrules": [
+        "public_ip",
+        "private_ip",
+        "port",
+        "service_status"
+      ]
+    }
+  }
+}
