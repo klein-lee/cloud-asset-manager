@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+cryptography>=42,<51
+openpyxl>=3.1,<4
+huaweicloudsdkcore>=3.1,<4
+huaweicloudsdkecs>=3.1,<4
+huaweicloudsdkevs>=3.1,<4
+huaweicloudsdkrms>=3.1,<4
+huaweicloudsdkrds>=3.1,<4
+huaweicloudsdkvpc>=3.1,<4
+huaweicloudsdkeip>=3.1,<4
+huaweicloudsdkelb>=3.1,<4
+huaweicloudsdkcbr>=3.1,<4
+huaweicloudsdknat>=3.1,<4
+huaweicloudsdkims>=3.1,<4
+esdk-obs-python>=3.24,<4
+huaweicloudsdkwaf>=3.1,<4

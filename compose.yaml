@@ -1,0 +1,18 @@
+services:
+  cloud-asset-manager:
+    build: .
+    container_name: cloud-asset-manager
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "${ASSET_BIND_IP:-127.0.0.1}:${ASSET_PORT:-8090}:8000"
+    volumes:
+      - assets-data:/data
+    environment:
+      TZ: Asia/Shanghai
+      ASSET_DATA_DIR: /data
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  assets-data:
