@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="多云资产管理平台，统一管理云服务器、账号和同步记录">
+<title>云资产台账 · Cloud Asset Manager</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<div id="login-screen" class="login-screen">
+  <div class="login-brand"><div class="logo"><span>▥</span></div><div><strong>Cloud Asset</strong><small>云资产管理平台</small></div></div>
+  <section class="login-card"><h1>登录云资产台账</h1><p class="subtitle">使用管理员分配的平台账号登录。</p>
+  <form id="login-form" class="form"><label>用户名<input name="username" required maxlength="100" autocomplete="username" placeholder="请输入用户名"></label><label>密码<input type="password" name="password" maxlength="128" required autocomplete="current-password" placeholder="请输入密码"></label><div id="login-error" class="login-error" role="alert" hidden></div><button id="login-submit" class="btn primary" type="submit">登录</button></form>
+  <div id="demo-login-note" class="demo-login-note" hidden><b>在线演示</b><span>测试账号：admin · DemoAdmin123!</span><span>仅用于浏览器本地演示，请勿输入真实凭证。</span><button class="btn" type="button" data-action="demo-login">使用演示管理员登录</button></div>
+  </section>
+</div>
+<div id="app" hidden>
+  <aside class="sidebar">
+    <div class="brand"><div class="logo"><span>▥</span></div><div><strong>Cloud Asset</strong><small>云资产管理平台</small></div></div>
+    <div class="nav-title">工作台</div>
+    <nav id="nav">
+      <button data-view="overview"><span class="nav-icon">▦</span> 资产总览</button>
+      <button data-view="inventory" class="active"><span class="nav-icon">▦</span> 全部云资源 <span id="inv-count" class="nav-count">—</span></button>
+      <button data-view="assets"><span class="nav-icon">▤</span> 云服务器 <span id="nav-count" class="nav-count">—</span></button>
+      <button data-view="manual"><span class="nav-icon">▧</span> 机房资产 <span id="manual-count" class="nav-count">—</span></button>
+      <button data-view="accounts"><span class="nav-icon">◈</span> 云账号管理</button>
+      <button data-view="jobs"><span class="nav-icon">⟳</span> 同步记录</button>
+      <button data-view="changes"><span class="nav-icon">≋</span> 资产变更</button>
+    </nav>
+    <div id="system-group" class="nav-title secondary">系统</div>
+    <nav id="system-nav"><button data-view="settings"><span class="nav-icon">⚙</span> 系统设置</button></nav>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="crumb"><button class="mobile-menu" id="mobile-menu" aria-label="菜单">☰</button><span>运维资产管理</span><span class="chevron">/</span><b id="breadcrumb">全部云资源</b></div><div class="header-right"><span id="header-mode" class="env-tag">演示模式</span><div class="avatar" id="user-avatar">OP</div><div class="user-info"><b id="user-name">—</b><small id="user-role">—</small></div><button class="btn text" data-action="password-change">修改密码</button><button class="btn" data-action="logout">退出登录</button></div></header>
+    <main id="main"></main>
+  </div>
+</div>
+<div id="overlay" class="overlay" hidden><div id="panel" class="panel" role="dialog" aria-modal="true"></div></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<input type="file" id="import-file" accept=".xlsx" hidden>
+<input type="file" id="manual-import-file" accept=".xlsx" hidden>
+<script src="resource-schema.js"></script>
+<script src="inventory.js"></script>
+<script src="manual-ledger.js"></script>
+<script src="auth.js"></script>
+<script src="ui-preferences.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
